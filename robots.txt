@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /favourites
+Disallow: /notifications
+
+Sitemap: https://keja.streamhubs.xyz/sitemap.xml
